@@ -1,0 +1,22 @@
+body{
+background-color: aquamarine;
+text-align: center;
+}
+
+li{
+background-color: bisque;
+padding: 15px;
+margin: 10px;
+list-style: none;
+margin-top: 20px;
+display: flex;
+justify-content: space-between;
+}
+
+p{
+color: red;
+}
+
+.hidden{
+display: none;
+}
